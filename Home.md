@@ -17,4 +17,7 @@ An event reminder is trying to solve the problem of forgetfulness or oversight a
 3. Time Zone Errors: If an event involves attendees from multiple time zones, there could be confusion about the event's timing. If the reminder system doesn't automatically adjust for different time zones, reminders could be sent at inappropriate times, leading to confusion or missed events.
 4. Inaccurate Information: If the details of the event change and the reminder system is not updated, attendees could receive reminders with incorrect information, leading to misunderstandings about the event's time, location, or agenda.
 5. Accessibility Issues: If reminders are only sent through one channel (for example, only via email), people who do not frequently use that channel might miss them. It's important to make sure event reminders are accessible to all attendees.
+![Flowchart](https://github.com/karen-kubai/software/assets/140653874/59374e12-9426-4ed6-8391-99f0b54389e2)
+![Sequence diagram](https://github.com/karen-kubai/software/assets/140653874/bb7c5fee-1b8d-4139-b6c6-34c9fb36ac9c)
+![case](https://github.com/karen-kubai/software/assets/140653874/b755a9a0-0ddb-4c66-b23b-dacd24e4a744)
 
